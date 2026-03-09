@@ -1,0 +1,16 @@
+{
+  "datasets":[
+    {
+      "name":"pos_transactions",
+      "layer":"silver",
+      "owner":"retail_team",
+      "sensitivity":"internal"
+    },
+    {
+      "name":"passenger_profiles",
+      "layer":"gold",
+      "owner":"operations_team",
+      "sensitivity":"restricted"
+    }
+  ]
+}

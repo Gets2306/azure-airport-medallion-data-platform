@@ -1,0 +1,19 @@
+{
+  "name": "ingest_fids_pipeline",
+  "properties": {
+    "activities": [
+      {
+        "name": "CopyFIDSData",
+        "type": "Copy",
+        "typeProperties": {
+          "source": {
+            "type": "RestSource"
+          },
+          "sink": {
+            "type": "AzureBlobFSink"
+          }
+        }
+      }
+    ]
+  }
+}
